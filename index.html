@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover Zimbabwe with Vivid Horizons.">
+    <title>Vivid Horizons | Experience Zimbabwe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="#home" class="logo">
+            <span class="logo-icon">V</span>
+            Vivid <strong>Horizons</strong>
+        </a>
+
+        <nav class="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact" class="nav-button">Plan your trip</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero section -->
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow">
+                    DISCOVER · EXPLORE · EXPERIENCE
+                </p>
+
+                <h1>
+                    Experience<br>
+                    <em>Zimbabwe</em>
+                </h1>
+
+                <p class="hero-description">
+                    Discover breathtaking landscapes, rich culture
+                    and unforgettable adventures.
+                </p>
+
+                <a href="#destinations" class="button">
+                    Explore destinations <span>↗</span>
+                </a>
+            </div>
+
+            <p class="hero-caption">
+                A journey worth remembering
+            </p>
+
+        </section>
+
+        <!-- About section -->
+        <section class="about section" id="about">
+
+            <p class="eyebrow dark">
+                WELCOME TO VIVID HORIZONS
+            </p>
+
+            <h2>
+                Travel deeper. <span>See more.</span>
+            </h2>
+
+            <p class="about-text">
+                At Vivid Horizons, we believe travel is about
+                more than visiting places. It is about discovering
+                stories, connecting with cultures and creating
+                memories that stay with you. Let us help you
+                experience the beauty of Zimbabwe.
+            </p>
+
+        </section>
+
+        <!-- Destinations section -->
+        <section class="destinations section" id="destinations">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow dark">
+                        FIND YOUR NEXT ADVENTURE
+                    </p>
+
+                    <h2>Explore Zimbabwe</h2>
+                </div>
+
+                <p>
+                    From natural wonders to historic treasures,
+                    there is something waiting for you.
+                </p>
+
+            </div>
+
+            <div class="destination-grid">
+
+                <!-- Victoria Falls -->
+                <article class="destination-card">
+
+                    <div class="destination-image">
+                        <img
+                            src="data:image/webp;base64,UklGRqooAABXRUJQVlA4IJ4oAABwxACdASpvAfMAPp1GnEslo6KxqJTrQjATiWVtGciSCtBV0Ont/e/qiUCJCe4m5558C8SFmVxG3R7r5vMLPllyrufSeJ8G/7jv1RPW1nXoxt0s5PZA++jDYI6I3pcqm2O3tAfrb6BgEcSEAwiqVqb2A1uIFLXW8q8+0rWrs3c4PeTGb9Msi/8swAeZhl+lSe0iadGKZul9Hna/Zr3qL/UIxeAax5a5qgox4ISBod1n+9eVQVvmEzl/e77XgvbekGvexeQyn/FZphsSLW2t19TQf9k3R0nZGQa+Tr/XwsgXYaJdypfw5RnInRlcpb333rTt2pH7G7jefWJtZdWxVjC7fL0xvv9ADwRijv765PLJLlGtYP6rnnqgXwPh9E3x+4A/fvu4EeolPsGAHbX9g136oyzQu4o8g1Lr819GgywakeodeEzLAMDbn4ts0bwHZdG/OFcSdcX/8/w04qwDqjNMewIu2Frz2gv7SNIhUjT9u8Ql+fGNF/1Qip22+NyCrFMvFNno6WytRHnyGmkA5XpJ9r2KdrLkd99uAcwhDApqYqfUliM/ksYyytWIo96H66iCBlfZTOvWdDCIDEMPB25jtq9YhAaKt00J5APmp+dmDzGMqjmTCZT2XBe+RbzTxAt1+HZ+mB0hV1scMMwd1MSbCsGHlVpw/2D1H/GuVLKUoY1/Uu8ylAexQexYHkp6HtZjSbIUfkJNi10coDqJRi7U+NrKKt8UTu361AwqGCmOIRSqfxCdBAnUvt5/oSM31YnpvX/PfIxXh+wNuvif2VdONW8InSkMa4NUp++8i8wtsYkxhzX3ke51w5BoATsjHjZhuTjeR6yr+djpGr0Iz6Brbp+Mm/3hBU5VWQL5is7Q6xAiSwWIY9IP6O1zTTzWQ322sQa+ctSmwdAQMfP7sGvlooET1odMwE4X0EVDGZvZk6YHN5G8b4MeLEJk/V9VQ/Qo1K58OMJ74xCg6M0f+3dre7laI27yxYbRcnVROykUvOgxxHIH67OyF4iTY2bYCD78/zEsUSa08c59NmdVtTr+UoWp/ST3huDdp/9zOB+opwYgmFdljiqyvGYoerEbs0TcgbWZS68bb3bjFTgS19PrGxMys2WfRl6EvsQrRMmK1eAP3vMkMsTQoLFQ/Nlxm38K17nFfXQr0GKAUDFVzmJ5jRGHjVhYFRjQVo4SSZ+kCiIF1I48xG7hrF5Idjaqmg5MCTPAsvh1HaZzJKTeXhB6FhWvKLKPm7Lsoi1Tgjh/2QtYkqsuZtmKsdhtdL1WI2ZTO24dX+euohXFrWv8duAnrN03a8GHYNtzLMo7RwWMTKKlhDAR2Zvg7sawCVMZ2q8fsKgz8DJOoO7XwaIeAEzQTj+HypRNx1lDuK4NaNjS7KqsoAASfYnIJYhoSQinHC2UiXUijhZcRsQ16Ijo72pedf+kXpClP5Qd/zdA4V6LiSAROkL2bUGQ3bP+Y3G+Z/+5Tkp1bjafQOx8ONW7a9X9yo3hJpwhf1XiVpu3MIhwbeblwKaEB6J13rdCn61ZqDJi3WnXmkX86pY3k0DO3N8fOuy75cGAS1Ks2OPS3STpMrPpzHDq6nfoQYd9xL1o9sroVxyfBKQmEcsDTB6nxQmakB6/aZmWL/H30dchaEdiKMvsuCPwqGjKTMnx50PQLf8jNYQUYarsbg08DIxXDIWYtLc/u7eAdfpdO7w27kzeZ+kIutyvDiDzpKtPWCdcA7zZYIKBNkBCqsI3Pbjs+MyZA9r8aV1ff2c3PtbjE/bw9H2nYXy/Ne30NPzvRl1I2OpFJ5iENTFTlu0zVliYfMH3C2XdJ29gYfL5MFqKIKaHbJo2H5o5tA7VRCOLFZVgkF9ynqfJQNcxBj2Xsw/jsYd5StjCasxOThXH1qrVNKgMJPoUXFlyPsfiPQd7RWdUpOzEUGsIDxmPUN6AohSzviajfVEG1puXBwxQEt69XSFeuPdcYaGoDxEvjncvrCIvoll3OaIfbWmiaDZMclIaDAk6QMJGOISBHJDXCcHY+KDNMXJq20m1eR2YioRcW9tnT8Qkd0do26G7qe0vYXWd5qFYi/23pzF72/Coa31EwE6XU8Bg27Q/RY5QU2zJgAD9iSJsJVf7nGQLjPEdvBHb5IV+YYkzObiEEhZT//wLHloh/Ufn7H/+L6HRpOfZleZ9MTo1TMaWD2NBmb0d3yjlPz2fCiU4MhMZC4SE9Qt0uo/WVcVnqPiaco3xXLYbA5oF432UkGf7YeWjTbPvXbE5waBxKhAxI7nuB2hYyfib5XT+PkzCB8/oDqu+OqXnBc1A9Onwc5vsaTJ7dRnAVvayDoOXYDcDzT8TuPZCFwVNHnEpyI7C5xvNeGSH6BV//kRYA9XDMhMR5zpjbyngZGUdpFgwOlkZT55aNL9O3rZleJWTx0jBvee7M+TAPDgshnn7/6nYT+NIEOy5VAi3dGPDO19SbhVtMr61okWNa/wYHFjEwR0XdatVvvTlYTcK0lzuVrDPkCbYZFGkssmrpCri8IwYbW8U1g6Ooto/zDdKfY8ZyHMR5LSTgmBtPewUipkarwg1PsCYevB0a/4HducHo3fb1mla18jtdloip1cUVHoQkW/5Y2cDBPXV663fJ5Vo8nPTbgEJA2ujte1Zl5eOHP/MtqfZjRBDcOaJVhUYKB82xZYO+Reh4PmErur2+9IFAR1E7gAZ7a8ddsO7p3NARto62oKewVvrfDAmBp+GlYhIkKsCXqFVY9E/xE5cM1rJ0iG9R8AX4hYizY1BCAixbQUdQ3LKF/XvzwuBAxK2BbhksGOIjPaoBvGxteY57WPox0IIAGQ4sjVxMhxg7pg+3KY5zedHN9p+PDCOq+mtAIVoCzyyafcYxaBT41NPBNRWyEN8bqGcxNo/uBzDENgmije1vkGOamKJdlvOp4gMv4zDVK00xevBByY/yhfxqT6F/vqC6gXNZWmhMoGM0wfKDB4IIvAkKW1jJHx5YrCGg2VIGjc469BM9iF4dVgsCpkMOdxUmbdTNBscmy9XTF48yg5pCKOFgC/M8ejFxu1mXqtSSZgutmfLmQTGXGTiQSWcqX8mbb2pvyb89xgF+eL9CE9cZCdbCaety5eGqXSmaUyrin4I8qfie4ByCR+43uZYSWEFOQDSb/e3pbn48+oMSPqNf74iy5UO0FuiDwe953W1b2qmXTxV7rW8rS8jUHpwKVp1zIbr9s/PXpARHYAn7fZMa0vY33pXqWy4gACC4ZXoiXieUjoXQt7Z4EAEne/eNkz248f1sqX5lUitw05kEx9boJp6HelGL9gOYQ5AS0FrzScs6SPcvSTf3mswZHG2aIgXgSxsAfJ1L7OuXYHVwtyeaiYXfVcAis2WbIyXFJBf/dSfASKfPhGVWArLH5gIdlFhGzCJkUuqskVaLOwEZoMgSONM7bXQH0Qv+GDLT36OHKZbmTKFtvGBL9IWVpYz918/Ft9MkhAgoKGQ3AaHbfZFGYOYpK4TJpm9EhXf086++Xm74m7zDaXxlrr4dVdSRFmLpLW1jj7oUQsm8eu8FpZmP4wi3UEFJBDTWBKIPrqM02Otoxa66iURxdVOR8MwpRSJl480GmJeBTkaD7zCFwetA7hO1hXuhuIgpdyOTNC1diKNDq+fDKap3mEP575IS8/vC1LXtK9osHD2CmzR22NL7PBDTmwMIfzbQr++3SFpWHqw8RlhRRXX6WKtw6SC6t2TNYqf6kZ+dFBOPxVjaopqqg20+2VZehCaDpKKepDTBb7c/tTdPyp95DCQBtVTanl3OLDE+crokb6HfG2GolD1JSpvOVuBNpwam0xtKyBApLeHOGDbnV5AHF1/73HZOIvBX+JfSlbal4/qU5idIKsI0Ytc3qGs2uB8cuBrcWPsrInvcgkQ6o1e3ZlkBczdylEhmTx/LlcoNJ7ATG/LhgB2o4V19S5MLn4FT1MC34waQ042bfT3C6SV2TDcz2B/yzM5kolJ79KFXKD6nac8lFV2V2OOW2+wTUxEvlCClGTILuaEhVHksQzX6IjyxluR1c1/UK3DCQMdhtzOrqPGjL9QE96hPO9kgcr/ACgTK41Unb452Z2BnXxB4kYfFspfiBtNPh7MQfQ5DDvUK3n/cqCt/L+zRBelVbvJdUImrqo9jekwiSLiYMYozPKQeolhZ4vwROrBtm3HDKzGndkgZFl+o9gjgew23HIaUkD2JeABUmE20zLMP949s/WZhN0zIEBqVmlIP3F7gP4Gn0zr0PScxbwem75doEetZkvwxBKocXMiZD4xcIIGFPJk6TzHgnBbfR9olgEB155Bo9pS1FRsmGzy0Qd3bb9eU9fYH96pcV1PLHUq5bdqFv+YJva3LA756P7KSVfT6J80YQez+cR56nHyvIrmwk2xhifuf+D671mvdenq/R0IPAkxwPRsvk0cILC43Yl3YA6ihtAhPMIBFOEAraZTUJbK/WsDLmq1PeMbypeotKerlxH3Vp4jon3Z/1VbZkySu0/QyDOX5jXYKWJBxg8JNGakqTzzfMAg2mIr10qzXYLS78XbLM3utsNXYckhBEkj3FKDSY/TJd/UHsV9j0/ituPIZDEDm7eWic8xGY5NjRj8kJPyrd2B+CKRZHqBR0KRIO8DQBPDzV4dP6uw1nuFwTpsLLJ24UIrgxh/QwvMTaZwl3UdbFkIS35SKKUv/Rv7zmEg7HIK3co6S2WCsJLIEEQEoY7+YGsNeMTQy40FXHNwJ0e5LG9TUgfWRRlC4yuSx+1rNxAoZZZi3ZTft/Y7IiyQ5pwk7eAPLaqnnVRZecW6PZDmXu2618iyjTi/gLulH6Tz3W/uzY1iYjwGknP1hjp/7V/PtuyC8aIyS9ZBWDJSzXC7HCulLM/qWCbDZ0EKIhZBHdno3polAMj1R/ZBfV+TcuxrHxNa0ycmpg97CLR/JyNs/Bx5d+ji59sttobIBRt/ds4VnXBFmrZpm6qkmI8LdWYiuVelzQ05KdlhC24kXAp+FhejHyu5/P5ELlefoXji7wIFeI4+6cKydrUB/+wSenz5o74B1lioOz1KpsAq6JuF6qhvjSRQOOcESFg/JVYEGnxPE4sf/oQ0fooJ5lxDeiZLnUgSz0Hkesbua22zM8/4ZfCpLRRKfDxUFPTcLfPYXg4XmWzIoZ0iXJ8C42xcyXdhK75FeRBgiK8l/zQH66EbN/WbG2AvvC9M/meUhFj+jE/gqpKpQPjWgoS7xrfsfFgOcE3HSQjEP2lKcxyhj70XhB18rBfpShKE9qEFqQ3QrFLcUgjZS0cXNF6GbEKudTZAq7RehORBTpMqmlwQDjHnIejUfjLYltePRjNlMfXT0If3RzgCbDkIgbyjMWsTwrVkbdK0+P6f0ZTaA6tezRuJC3GP9Wja62RHh9sRP4/q65lCZTFIw3U5EeLFVuRrvpMySdQxu4dsyvF6EEz57heI5k0kyZK6XVrR9fgEbrKvYZDU4uTpV1yGixyO62c7HfwVVb60Wu4D3JtGhb6YWQ0VuKTwoaIMZld6dqqc6wcWzKGW/iqPwN0cdBbNfekjry/Rp0JYLBN8WFQWp0UfCrc2SZjws/64+M3zJp4NhPBvUltkt3xrZcvhN+2NOo17MpNHwwv4KZQdX/M4qsH/ZWOWB4jZdmaidq3nae3DbWKhTxCtGvcoQAliWZbKGlgkS2H2y+kKqjRO+YCS9LQ/9s2Pv30h7H7wckXGGqzMQ/lec7YnSC1JgFhsV7K1r6g+zPCV7nDVXR7u6xIUeJSJvc9reQBg4fcpK5c9wPbNOZDNAG/zWmj/rkj9DQKm21BMXD3zN/W0gFnql0IIgPInCoHWw9Bs3Dz3W4sCqo+rp3hZmxjkib0ECaBEtJkZVbj4EDWtg+jI6wKPwYdn4deZRXpQm2OODGRumotzG/TEj67l+VhxeZ9Pnka70G3fVqMVEFTjzFLLJY7m4S6WYvGusyqRecwYWNthansxT+MDIxjEmB0Ao5eq+nzarswimz4536OJPvY2QAro7WGQaxWSPYuNMvlIUNtYWZw5LjYi4OTLq1A8LJl7OOaSyoNdgLaR8EbE98NRGvwNYJKbF8xG2T1o1zknwIPVu+5B9fVfIpyKrT65f5w6l55K7lPiu+nBuWfy+vq+C6qBvtW5yOmfEULA4vqkM1ulI+lO2m4cq54kom73qEF7dHBGRTY5jQmW7K2ZbC5FOu+klMrjOjuU9ghRB+GtUk6hN+b+VivW7NktvF6Uo7Acf8PH0l8Tah1E7GVeWy84Wb75twzQ2AsQQhXGGIDOyWES7ZNYRtA3AecW7o4vRXO7ORyrwv+AHTlxPSONkAhkXrUrEGfC3zNeobHVGV5RUEDDhR8lVHs8lteIisIKdit+bfFmK/GTgxIiYkGIAsfYW1naGFDSgdrXdmPRRgmJ6NE4h1DnMhcd22qSe9kjlUW3810Q3eWQ3mIpGehur0kUBCWu22dgL/hijSpvL3fPVUZges9ou+VKMyNYUj7C0SUhJcxKR6Ki9AJ4Pe72Qa+4ab1ub2Tvc6p70hmboFDujOvRoPvPGBxMzfdnx9GcBfTcWBu1zlxrPn4foYVq5iBapOdPLhZzEDShjUr/ok+N6D8k7f42nDihGAudyLdDjCiy7Xw5Q9XL5ZpIvb0e57uu3UgjC6Eutvm5mREvdZqWJv8UgpmLv5+rniylYJwfUaEu7rK/Q+zgJe2AIUguXaF2vr3sJZaoqlQ9YJGJsSWEw7s3RUgRdYyAE11vexA8bD/cAtAXLHLFcMvMsYSw/Al4D6mYsvjGviBYaalBqFI6V3WWosSyYp7dOXx025dNQ/zlm+sX9F0jksjKzx535JfySUIYwO+X9jWDbPKIkzavG+60t3DmD+mXusIkzv6NNZc8SXIiSoK4rj6dNAJ8ebFv02ZPqcPQFiWT4Y5jTKAKdmo3niFttfeSAmDQUGVfar3HPzHarQmOhNX1xNlH8L9MjTV2+uixXLkhuO4YcOw9WhJNQCPWz+yAnQ+D68Cc+ChSYucvukGnZNnG5hb/hjQWvm3iBnZI6iuBY23OZ1uZW5yJ0avX4zlJDD5DcLlbktA0l+fZekZXOc75RO0FMOfSYWSdb7KkIl9GpEJbTTeZdvCR/Yk+GG6+8ngdzCWsZrTyrDyVgQFM5pp+GMrdrLFh7jsAhxPv10eOPa7Pis6cbO0I+ABOSD3oSt06cBN0q/ZDDQM/lL7wNzJOdizusj9iK0IkO9oZ85Hc8UIriMoamT1GEbCx9elcoTLPZ5872yP5s47IG2L/i0soVOHnFWxn/k/voQ7kuNPeiBVHoUJUrNnUrUcJ9IXpT6WqND0uMwTopuXpm/LsvhdAqvbSmkgObuGhTA8Nc9Cf/LRVfBpQBHyit6kliJcSKLHYXOQ+//F+cZz0Bm1lyv0eCNDeQScrM2fGuLCTlgOncQxvS4DE0aquV8Ya/O1FUe/reETWlfrjJ6yE24iGQ9WfnmySqKaCUcX0tHPR8H1N8mOZjErJyz3hBJQl2A9fq4EhecdD4M0SGKNjq8TDsgdxJ3qI8kQBASd9wtcNrjVJucZS1ZRyJBRE0qKLNhXlPli0tTT5WZkK+kH8dqNy0+pbENR5JQS0DeykZWfUSoOLdHRdG+wTEYoTIsr0CrpPbR6rHhKROK5hLzGTvZhVCyXwBL1RTD8hckSQqE1Ti5ac04csIatHDARApNpEfpyY/dS3XGkoTgWO/sieU0s8cn2D8HzbWCZd8FSDS4u37NhNJEmRjKLiQ9sNYwyW8yWm2hs4veDvmeEAWd7YAaEV9ImJvguJUg3chGhANcUvjryVWGjuB//VjzhDQUBHPl3urZAPpiUGqm+WlzP8dVvB77dUVtKkhvnx/Y1TcElicpvLRZIkTpqnpg+itaPwX0M8VgX3MB2Z6F5bDeJOwVZIoo85oNdGAzbvewLgOyNTiTuJZ+zk5JbUC/ijgsTeI/XpD8eLIkgbHN09G+MXb3x/6Brjy4/9LPQpXRHsEAanFTeVzQ94LeLlAw3yCJs6RDDnmFCPhEgi+7V9vvgbI8sYXi0MzfKuiLSvkAdMy8oIZ12Fpo5QC2kC4yC3HF/QX9bp9KxXi+eEDbjQoxINC93K3cwt8rvuJ8oDnkg1QfzvUma5F3p0GlDTAww3trHMl2DDamCVAOkapW7QOrwwQuGeBI0IZryL4bET4/PM8JtgJmSgy/Em8I51RUidVyCIIP9GgSZ2jpgrqesaez/qRj7TbKaYZLAcFjX2vZSk2C6chEz17TQSVs/xLZHBgdogRrzZio/iNIe3UwcgY75iuaN/H402jvhjn2biqOBPaFpC6XfNtCItcKwoJYxvnNc2jowfBUCTq5LvqS3jNkIxT2cfCScv2V8EFO2G+gJaQVrle2khjlGMpt1WpPAbfQ7I2tQiav4Wdbv+QIrWsGkJjQtCKBBZ95tPMD+zIDaEAU7Kgs+EHW7f/ExYaQoHjE4V+oXGDK0zpS/p89BiSwIGLjpB4peZi9fSdS7uJHAXgBw5vt71NCOv6tOqnmfaEvJYiYRO8AsCyjyA2RJhqiHA2urKIzGIO5SvTxPECBFtHJiYeyqMWkK+gpsICUHqHsVRF3+czqFTXRd+ek1BtsURpm8O3/xd0NxKPywMLYXheH5LvgkyuvIGh9FU2CC3B6Bi8rGiL5Tt5E/CHatWHEhUVm8AtoNBUYd90VjW9Ze10uK/QdbRmKhg2rpQJxQe7K3MeUNltgvXnx+HxLbXX8ZVsnTeOQJwvqGWz+kmj+CarovZDL5HNcODO6elt36mHYAbtpgXQmRCeGe7q87bUZuRM6VU2U6o1+Ud2WnT6hwoGz7T0QaudYoeE1OFysvr3ZvyX/jbt9sivofbT/DxUiYttTn2HxPHtJDFCsuRuA8qPaYc5ByZZbkSudzPNz4LpscLONUg2g1VrPRQZx49Hk8HYOXztndQ6jAwL8ozVKgH9ykxrgNKJTbZ3ucvq8U1u3gmc/G9hOoGbQ3eN5lnh4XuVdbCcHMn/G+Rolb4HihpdI/VXk/TGjGQLAhfkEDoQQmJGbcdUoGmVvybZ+tcGO5n1Umj6Bk6BFn/RXi32c27Cb2ou6X00+uxpM6Meu03Z9Kz1AofQU+H2QMGp1mgZ6Pk8bgR5/mbtLQO+t4FUq+r3TDqj8imeKv5r29XeA+xi6N8dnlBTYhmx2aMT1Nxls4YZ2G14O502KRhn0LQTwLYgv8+Ly3qVOSGq99YTI/kLrI3fyfnp1qcvVCbJxq4joZ2uOyk9qYiP8PjdhhXIoOrJbUBv4P3oM/vganyRKMw9gMSIM+CJyzOmxDIxehBXmMm0Lv+mivecYhTnUjfEsq74Romc7EHYunoog2fodA5vzPl3YKXavLu8Uw55fxi8bodCBKjxHzDNWa7XjhstA80TC0rNwxS1b+oumU6y9DQBRNa7q9CcLhTK+hhNSOSRd+vAX022Wo8C2YLBvJrkdE7XeX3mcI1YuBt8GQcPgJ0uSnGb+Vu5sYL9l0EkyuuFkphnjV/21ZlBnBJBF0WWul7eDwp+fJ4MQm8Zk4DUqx/Eyf/gLpvibpWWHbBM6VolDx9doAAnVGO++nAjJBowBz3QKo1Za77fh1NMEz+pUTFfMT+w7Ub67qh4Ht/kMtyZwbvEQ3jrhx5j4zLwU2rRYc/3YF3wU9NOqVfKUkoBAuxkbIX6B5ruDrw3/kaf2GFIroGWlp7mi1rWnHMCVyUEkc6TOX/vWMXAf5pPRb5Qtqgs4hVMYGSCVsOM4gN9UiyT3y5pScEOUhjMuWjmEEAqB4RQcKBpu+yzBmFEgdtOueUo0eP4I36C+3FVt2yIS2KAH2gvjPs4kJB8ypE7XhsxbaTrCfUU8Q8rjvycyfGL4rdmuIwj6iuwraR49vuBJefbKn8sD7uv7yyhzJNJbkxFkdTm/rv803LhVQu961cFI9tHHodOVzphKj6va3ap7rDGB2YvBN6WMD2h78jILsFpWexh0bfuRRnInrLsonsa+sERWFQP8Ue5AESg1bLpHO0IlN+bryX6iU0TveUxFl/kLE0zKAWHQeV3nf8KwLlPK4DPYRYQEGDtVf6vzRyu5n3Oskdalu6wffbut/28Z0lv9ClH65MmU7LGKWla5mtvcEB7stkTfoepZeVcbilPZkKlPYAOwxWtoBrCD7gIRL6s9b/DAzgX4KBEu8LiahAZmejD+Br1KcW8cChN4a73EmRr3VK7MCEEEyGEFdU+4bHhMk2kd4sKrw731pKZqcoeQOQ7AmKgTuaAdjA+3ShpiZm3L7dtyDRWMfRNWNv1bqk29MoqAEdJI7dEK9HSJYt6y6ukTgni6fAi87Om2v94WcX7kAp4Hvb+ioa7wM9kJRTFDlhg5hiMkEV9bTzF6n8TbCTfwG0vtGZST++ZyPS2FMfa8T5JLluTo2FiYxJfTNO2lLq7aQnHYv8AXsiY/CtR4wwN+0f0QesVisNs2IW4MticBYT1LpXjNtLqm4UzojQKTeohLGgtpXbCRye8GxmOaTkBuQDiaPdj69g2uTR74ckKBky3jwB6cSBFuRKq9dRGMXSvza3hjfcdGwZIbgoIdIwklt1rt4mAGBKpr4a8jrxIaejus5JCrF22RJMqV5grFCbBpXzl3Rk3uQhC4ZiPm1nQn2kol/iBlN7/NIFXGzNbyYaCFCKPuKuCGEzuWjmhXL9Q7HPX96juXHcI8Omacd89T0eqZdQWgs/SlhKPJTR0wy6aeCFUjVyenE4kKWOwaXUVspq2TPETNvFR6V1E/Wfj60hSt3FIzkmM3Vf6aDGwGsgKN7qi63HDo7ZhD2II8PgGAXwNRUHSNnO6KS9INrSli6tEcs7cUs3h4Q5Mn2X9FPt+PAWL/Kl1Q/YcomG7v9nx1Ni6lcU5EJIF0tpRMePog72YYpAnnYD1MmALR7eNgyY+cO9yDZ0wwB5RRcbVwYIoG7SlW6x2MZ/l0D9JIq/m5Pbn2DETBbLdWpv84k4djItEzc2fKECBAyzFkyR7TtnkUFRnoKvdKkSwNjTGHrRf0RqVCiHiYizA678OemiAcMyQNApXEnTc7HqNz/6ghvrI27NvzdM09myryyZHeXxnivCI4T+skIfmfBIbT+nHB0jsH6lYW68h1LIWqXLH2Rk2RHEJqFFvdX/Myr7a7+EMN5nk7W1+YQ8C5QJ0Fr/jZJnIP4fa7c0WMNE0ToQnUMUWRobnWtHjRLfTxuPEKbdUlpmJoLt7ZwcrlQT52HzLgx7yy5hXihdQxaFLi7aKKtUgLg8CBDsVX/H1+weeQIKp+u9ge2Z7fkZhMd714pm5c0IGT4/iSbiaEs/x53y62UpermfOc+wv59F45/1oC0hzELb637b1Hb3++QBS9vXxeUUex045pZuO4eDTkrVK6C7chDyiBI/7TPU5asxOhEMRiYs3RkRVkPM4l6rLEUEQ7iajFUoD8nMoJQdpVlmdHjOyzpNxLWZxyZx1ZHcnphBUECFMJ9AosFVW27yezQgFdXaRwrOHgXSm0OTFVOE6ooEmTa2aPDmISOl8K3sONl5JFpwLNJt8QdFeWDfZbN01KBujEiIJUc+IG/JS163y8S7mBNkr1wMcZBMFHeaaQ1M/MjFlqmvZ6CPHdTTatV8j6ssFlDzSo0EkLhuN3mf4MsOH7pRDl0n6XhFKJSg1kV/fkdZMR3a4EHJBHHf3nsrHNnVfxASsog5osdJLHRJixqmWsRkN2cO3DSYhVZ7Z2b+cES6Ziw7bNDQO8Qb3VjBSE14fJH7MiX3B+O9mKO5drrR04a3tmtQt0CJ/XJzXez51mP/8ZfwyPQr62hd+nVoUDd9mgZiPngg93IA6hbrIC21ykseGGHncM345h/Q/pGP5cXyk+mOuj9nCwk1sTAYgbgHoWYtuiJ6aohXQpAZmHpV+NgxaseFDpsJsIYoY7SnSJOfOKJdIJkgd4+Gz39FRpOd6xw/h1+UBjCDpLrfraISd3RPe+BzRpto2Jkr9ReizDB2QRbNROXxJ30z79kwQjwXrghEM8bUShtKoEtVp1B9AMaLi3iF0Qr04NgMF2O4RmMAADjmvVWKZ6KUSkJHdTz7GZMXj2YlmvCzg6QludkpWdyVf3P1fsuKuB70m6e/3XwnXCoSlkB8QrdWPXCMXzYzBPzB7m+KFFN8anwf2Urh6Pf3hI2f4CHXwndQriw5GBbpEbQPOgLxWQOTxGctm6jEYiPPJXW0O3G2gGHRknQXhNYYEY6RmzY76Kdp52ydAdFQbEl8f8wMxPQg9iQkBvSu3MXGFWw45XYm03uqSEuZFSmt0K2pvFca7A04M6JBIVz79AleX4xPIIhuwORz5+aDpI5uqO9NvEwOaID2qAK4EUUjGaklhzxGoTim1kwzEbT9YWxopoYSX0WXpt0AFax6tq50zabDWPeySu0vOT5pVysb1Ig3WcimT91v4StPbrwZY+Nie94o5ECXj923E652NUKrXyr+itO201gO6n3xau++6R092eoUhnxiEyNwcRexjW96KMG2cCFM4dQqlVrvKMBbn8bsJQG/0G1/v5nalQQx30MvNAn6If38iMPOYRYdIdghPWFxi8gvQGwpgPesT+a4p1eR7CrHRGh0qsGKf9Hzf45h/ibJ0U4q9F8ahk3/G1y0T7w2M8WC904mYlSuyYXnbKsSxIkM3mu3ZCfW+4lpDQ3F8JGeexoZZsbvQpUIQ1UILkWqPZgrWu3s9sZXV2HqLnieAAdVvzK181YQY7642N8Uwqs8rJygCTUBpkcNvdMSNEGQARKM7mb+YcPz7YV66MmmHvhVdKXKwzq6WY2ehey0leesNxXj2cS/UGJ/neyCf3yb9vN0MhIEFsXioyuJxOTKxV+Immo65bySvJceCCt4co59LFuwHEa/4cyRsM9wZ75t9bJ2h4/75dQsy4Ku6FfW8C84uA+t4T2Io9IbMHKPEQDYkLY/wR05B6WcrCMwqHn056dc5IWLJARrYoY3W7HqNYfj608Jtj0JkMOsz/IcgJCjJvy31k1At3isdqZfYmdy9Bn9A8ilPtV+jqJuOb4924q7c+oxfV+CzHwPPQ858e2pvAxBqZvdIISkCw7FAYyKCfD3Z+Pkc5RZNMTFPEsHpHdP2Xykk4hMNzqN07XYqQnZgOwxOnArnI8u3L9iAF3yg4SuZ4aEdSyKcEJAnbkgN1absgu74Chhbq6L0YG8G/H9mwsyR8HynSGaU+jpkyNx3zWa5K2GAaV8ObDCUp1Cvnztz8urjFykSa4vu1mxn5Tlz0dRLjordvVXSnn/TbN/7m+2RM6ho1K6toUXA6e17utkqJjkV0NYZVKUOWxOQYMVmVCrVqysFcfiYMES/BTsbHk4zC1Hzo5OiPMOA1cQtYRB2f3KBl2mfE51TCsvcTKtsXTalmTZiuMdKrwm+hz6/t8eQoFMRp7ps0MmZ3lH6A4xBqseGHcFU5UxSV4FGRyeOPIWqykQMA87sMo3T3VdHegDtOCyIpKftSKnXFbf4v3e0GhKZAyUdyfjnZ+o/0OB2aHprMk/WCzHJvu+AkMtS2fdSf5F6pv75BWcWxfG+7b3ozUw7Hshgt8FDeCk7KA9tJiwnIRRxJS913FTuTgLeoIRkVhf3DoWa2ah7qDeldT0M/CPvvoLAJ0BDAUAx0xL9D8ZeqS+Sq/PeDlULJTpnF9zbmwhnJKGyQ7nNfo27hk6SjeuA13nZ5BhJ3UWlrbFazHM/NbLNSgMQIkA2rE6HvM5zVLX7EL3o/jfnU7ZZfy4xnYndUGqmJlWIOKJuR60SlKv/B9Of08XYUcKejvgAPvTEUk5K1OBMXTjNYSMK7NHayJZcHnGAan44JAY1nvgVz67iPIHfF9jqChGGsGPtgEPrlEcNbU/ubIeUph8JQAAAAA="
+                            alt="Beautiful natural landscape"
+                        >
+
+                        <span class="number">01</span>
+                    </div>
+
+                    <div class="destination-info">
+
+                        <p class="card-tag">
+                            THE SMOKE THAT THUNDERS
+                        </p>
+
+                        <h3>Victoria Falls</h3>
+
+                        <p>
+                            Feel the power of one of the world's
+                            most spectacular waterfalls.
+                        </p>
+
+                        <a href="#contact">
+                            Discover more <span>→</span>
+                        </a>
+
+                    </div>
+                </article>
+
+                <!-- Hwange National Park -->
+                <article class="destination-card">
+
+                    <div class="destination-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=85"
+                            alt="African wildlife and safari landscape"
+                        >
+
+                        <span class="number">02</span>
+                    </div>
+
+                    <div class="destination-info">
+
+                        <p class="card-tag">
+                            WILDLIFE & SAFARI
+                        </p>
+
+                        <h3>Hwange National Park</h3>
+
+                        <p>
+                            Discover wide-open landscapes and
+                            unforgettable wildlife encounters.
+                        </p>
+
+                        <a href="#contact">
+                            Discover more <span>→</span>
+                        </a>
+
+                    </div>
+                </article>
+
+                <!-- Great Zimbabwe -->
+                <article class="destination-card">
+
+                    <div class="destination-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=900&q=85"
+                            alt="Historic stone architecture"
+                        >
+
+                        <span class="number">03</span>
+                    </div>
+
+                    <div class="destination-info">
+
+                        <p class="card-tag">
+                            HISTORY & HERITAGE
+                        </p>
+
+                        <h3>Great Zimbabwe</h3>
+
+                        <p>
+                            Explore remarkable stone ruins and
+                            stories of an ancient kingdom.
+                        </p>
+
+                        <a href="#contact">
+                            Discover more <span>→</span>
+                        </a>
+
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Why choose us -->
+        <section class="why-us">
+
+            <div class="section">
+
+                <p class="eyebrow">
+                    THE VIVID DIFFERENCE
+                </p>
+
+                <h2>Why travel with us?</h2>
+
+                <div class="reasons-grid">
+
+                    <article class="reason">
+                        <div class="reason-icon">✦</div>
+
+                        <h3>Local expertise</h3>
+
+                        <p>
+                            Discover Zimbabwe with people who
+                            know and love it.
+                        </p>
+                    </article>
+
+                    <article class="reason">
+                        <div class="reason-icon">♡</div>
+
+                        <h3>Memorable experiences</h3>
+
+                        <p>
+                            Thoughtfully planned trips and
+                            meaningful moments.
+                        </p>
+                    </article>
+
+                    <article class="reason">
+                        <div class="reason-icon">◎</div>
+
+                        <h3>Personalised journeys</h3>
+
+                        <p>
+                            Travel experiences shaped around
+                            your interests.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="reviews section" id="reviews">
+
+            <p class="eyebrow dark">
+                KIND WORDS FROM OUR GUESTS
+            </p>
+
+            <h2>What our travellers say</h2>
+
+            <div class="reviews-grid">
+
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        "An unforgettable experience. The scenery
+                        was beautiful and every detail was
+                        thoughtfully planned."
+                    </p>
+
+                    <strong>Amara M.</strong>
+                    <small>Vivid Horizons traveller</small>
+                </article>
+
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        "A wonderful way to discover Zimbabwe.
+                        Friendly service and memories we will
+                        always keep."
+                    </p>
+
+                    <strong>Daniel K.</strong>
+                    <small>Vivid Horizons traveller</small>
+                </article>
+
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        "From the landscapes to the culture,
+                        the trip was everything we hoped for
+                        and more."
+                    </p>
+
+                    <strong>Tariro N.</strong>
+                    <small>Vivid Horizons traveller</small>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <div class="footer-main section">
+
+            <div>
+                <p class="eyebrow">
+                    LET THE JOURNEY BEGIN
+                </p>
+
+                <h2>
+                    Make room for<br>
+                    your next adventure.
+                </h2>
+
+                <p class="footer-description">
+                    Get travel inspiration and updates
+                    from Vivid Horizons.
+                </p>
+            </div>
+
+            <form class="newsletter">
+
+                <label for="email">
+                    Subscribe to our newsletter
+                </label>
+
+                <div class="newsletter-row">
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Your email address"
+                    >
+
+                    <button type="button">
+                        Subscribe
+                    </button>
+
+                </div>
+            </form>
+
+        </div>
+
+        <div class="footer-bottom section">
+
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-icon">V</span>
+                Vivid <strong>Horizons</strong>
+            </a>
+
+            <p>
+                © 2026 Vivid Horizons. All rights reserved.
+            </p>
+
+            <a href="#home">
+                Back to top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
